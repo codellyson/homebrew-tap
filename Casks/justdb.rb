@@ -1,6 +1,6 @@
 cask "justdb" do
-  version "0.2.6"
-  sha256 "9223c86aebb8d6acdbf691bda1c34245602ae56a8fa39c19a76794c6a35e7997"
+  version "0.2.9"
+  sha256 "d81657a9b775e6e56a11a606fa1b9e28ed689709ce8521bf39b22d05771e4e6a"
 
   url "https://github.com/codellyson/justdb/releases/download/v#{version}/JustDB_#{version}_universal.dmg"
   name "JustDB"
